@@ -1,0 +1,9 @@
+# Secrets and Credentials
+.env
+*.env
+.env.local
+.env.*.local
+
+# Potential other sensitive files
+auth.json
+*.pem
